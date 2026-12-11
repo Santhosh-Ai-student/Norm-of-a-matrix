@@ -33,7 +33,7 @@ print(InfinityNorm)
 ```
 ## Output:
 
-<img width="662" height="405" alt="image" src="https://github.com/user-attachments/assets/fb9c761c-8f58-4127-af78-a564dacc0f2c" />
+<img width="690" height="721" alt="image" src="https://github.com/user-attachments/assets/7c5c9c3d-cfe8-4ad7-9162-c65d6074880e" />
 
 ## Result
 Thus the program for 1-norm, 2-norm and Infinity norm of a matrix are written and verified.
